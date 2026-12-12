@@ -51,7 +51,7 @@ class PhoneSalesDesk {
     }
 }
 
-public class Main {
+public class Starter {
     public static void main(String[] args) throws InterruptedException {
         System.out.println("Shop is open");
         InvoiceNumberGenerator invoice = InvoiceNumberGenerator.getInstance();

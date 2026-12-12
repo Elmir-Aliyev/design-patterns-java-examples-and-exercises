@@ -1,4 +1,4 @@
-// Fixed wiht enum
+// Fixed with enum
 
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
@@ -19,10 +19,10 @@ enum InvoiceNumberGeneratorEnum {
     }
 }
 
-class WebCheckout {
+class EnumWebCheckout {
     private final InvoiceNumberGeneratorEnum generator;
 
-    public WebCheckout(InvoiceNumberGeneratorEnum generator) {
+    public EnumWebCheckout(InvoiceNumberGeneratorEnum generator) {
         this.generator = generator;
     }
 
@@ -31,10 +31,10 @@ class WebCheckout {
     }
 }
 
-class PhoneSalesDesk {
+class EnumPhoneSalesDesk {
     private final InvoiceNumberGeneratorEnum generator;
 
-    public PhoneSalesDesk(InvoiceNumberGeneratorEnum generator) {
+    public EnumPhoneSalesDesk(InvoiceNumberGeneratorEnum generator) {
         this.generator = generator;
     }
 
@@ -43,12 +43,12 @@ class PhoneSalesDesk {
     }
 }
 
-public class Main {
+public class StarterEnum {
     public static void main(String[] args) throws InterruptedException {
         System.out.println("Shop is open");
         InvoiceNumberGeneratorEnum invoice = InvoiceNumberGeneratorEnum.INSTANCE;
-        WebCheckout web = new WebCheckout(invoice);
-        PhoneSalesDesk phone = new PhoneSalesDesk(invoice);
+        EnumWebCheckout web = new EnumWebCheckout(invoice);
+        EnumPhoneSalesDesk phone = new EnumPhoneSalesDesk(invoice);
 
         web.sell("Alice");
         phone.sell("Bob");
